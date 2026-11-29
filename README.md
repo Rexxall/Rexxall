@@ -4,8 +4,8 @@
 
 **Recent releases**
 
+- [Video Summary 2.15.0](https://github.com/Rexxall/obsidian-video-summary/releases/tag/2.15.0) · 29 Nov 2026
+- [AI Accounting 0.10.0](https://github.com/Rexxall/obsidian-ai-accounting/releases/tag/0.10.0) · 29 Nov 2026
 - [Polyglot Helper 1.12.0](https://github.com/Rexxall/obsidian-polyglot-helper/releases/tag/1.12.0) · 26 Nov 2026
-- [AI Accounting 0.9.1](https://github.com/Rexxall/obsidian-ai-accounting/releases/tag/0.9.1) · 25 Nov 2026
-- [Git Note History 0.13.0](https://github.com/Rexxall/obsidian-git-history-view/releases/tag/0.13.0) · 24 Nov 2026
 
-<sub>The more downloads, the bigger the poster. Redrawn every morning from Obsidian’s stats file, last on 28 Nov 2026. More on <a href="https://rexxall.github.io/">rexxall.github.io</a>.</sub>
+<sub>The more downloads, the bigger the poster. Redrawn every morning from Obsidian’s stats file, last on 29 Nov 2026. More on <a href="https://rexxall.github.io/">rexxall.github.io</a>.</sub>
