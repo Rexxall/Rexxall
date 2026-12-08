@@ -11,12 +11,12 @@ I trained in medicine and speak Chinese, English and Japanese. What each poster 
 
 **Obsidian plugins**, newest feature first
 
+- **[Video Summary](https://github.com/Rexxall/obsidian-video-summary)**: A video link in, a finished note out. New in [2.17.0](https://github.com/Rexxall/obsidian-video-summary/releases/tag/2.17.0), 8 Dec 2026: Writing styles and the quote format keep up with new versions.
 - **[AI Assistant Suite](https://github.com/Rexxall/obsidian-ai-assistant-suite)**: AI suggests title, tags and folder. You tick what to apply. New in [1.11.0](https://github.com/Rexxall/obsidian-ai-assistant-suite/releases/tag/1.11.0), 8 Dec 2026: Your edited prompts survive updates.
 - **[Git Note History](https://github.com/Rexxall/obsidian-git-history-view)**: Find a sentence you deleted. Take back only that part. New in [0.14.1](https://github.com/Rexxall/obsidian-git-history-view/releases/tag/0.14.1), 8 Dec 2026: Other plugins' dialogs keep their own buttons.
 - **[TaskNotes Countdown](https://github.com/Rexxall/tasknotes-countdown)**: Deadlines from TaskNotes, and whether you will make it. New in [0.4.0](https://github.com/Rexxall/tasknotes-countdown/releases/tag/0.4.0), 8 Dec 2026: Try it with sample tasks.
 - **[Japan Work Secretary](https://github.com/Rexxall/japan-work-secretary)**: Part-time shifts in Japan, warned before 28 hours a week. New in [1.9.2](https://github.com/Rexxall/japan-work-secretary/releases/tag/1.9.2), 8 Dec 2026: The plugin looks right again.
 - **[Pass Countdown](https://github.com/Rexxall/obsidian-pass-countdown)**: For passes: uses left, days left, and the pace to use them up. New in [1.6.2](https://github.com/Rexxall/obsidian-pass-countdown/releases/tag/1.6.2), 8 Dec 2026: The plugin looks right again.
-- **[Video Summary](https://github.com/Rexxall/obsidian-video-summary)**: A video link in, a finished note out. New in [2.16.1](https://github.com/Rexxall/obsidian-video-summary/releases/tag/2.16.1), 2 Dec 2026: Frames in a note fold to one line.
 - **[Polyglot Helper](https://github.com/Rexxall/obsidian-polyglot-helper)**: Look up a word where you read. It comes back for review. New in [1.13.0](https://github.com/Rexxall/obsidian-polyglot-helper/releases/tag/1.13.0), 2 Dec 2026: Learn to say it.
 - **[AI Accounting](https://github.com/Rexxall/obsidian-ai-accounting)**: A receipt in, a checked ledger entry out. New in [0.10.0](https://github.com/Rexxall/obsidian-ai-accounting/releases/tag/0.10.0), 29 Nov 2026: Income.
 

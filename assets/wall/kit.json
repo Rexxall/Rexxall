@@ -63,6 +63,12 @@
  ],
  "releases": [
   {
+   "name": "Video Summary",
+   "tag": "2.17.0",
+   "date": "2026-12-08",
+   "repo": "obsidian-video-summary"
+  },
+  {
    "name": "AI Assistant Suite",
    "tag": "1.11.0",
    "date": "2026-12-08",
@@ -73,18 +79,12 @@
    "tag": "0.14.1",
    "date": "2026-12-08",
    "repo": "obsidian-git-history-view"
-  },
-  {
-   "name": "Japan Work Secretary",
-   "tag": "1.9.2",
-   "date": "2026-12-08",
-   "repo": "japan-work-secretary"
   }
  ],
  "features": [
   [
    "video-summary",
-   "2.16.1"
+   "2.17.0"
   ],
   [
    "ai-assistant-suite",
