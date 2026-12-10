@@ -3,82 +3,82 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 42.11,
-   "d": 274
+   "pct": 41.78,
+   "d": 281
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
-   "pct": 30.67,
-   "d": 200
+   "pct": 30.78,
+   "d": 207
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.22,
-   "d": 177
+   "pct": 27.44,
+   "d": 184
   },
   {
    "id": "ai-accounting",
    "row": 1,
-   "pct": 38.33,
+   "pct": 37.11,
    "d": 155
   },
   {
    "id": "polyglot-helper",
    "row": 1,
-   "pct": 35.44,
-   "d": 143
+   "pct": 34.89,
+   "d": 146
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 26.22,
-   "d": 106
+   "pct": 28,
+   "d": 117
   },
   {
    "id": "japan-work-secretary",
    "row": 2,
-   "pct": 25.11,
-   "d": 92
+   "pct": 25.44,
+   "d": 96
   },
   {
    "id": "pass-countdown",
    "row": 2,
-   "pct": 25,
-   "d": 88
+   "pct": 24.89,
+   "d": 92
   },
   {
    "id": "noesis",
    "row": 2,
-   "pct": 25,
+   "pct": 24.89,
    "d": 0
   },
   {
    "id": "bunmyaku",
    "row": 2,
-   "pct": 24.89,
+   "pct": 24.78,
    "d": 0
   }
  ],
  "releases": [
   {
-   "name": "Video Summary",
-   "tag": "2.17.0",
-   "date": "2026-12-08",
-   "repo": "obsidian-video-summary"
-  },
-  {
    "name": "AI Assistant Suite",
-   "tag": "1.11.0",
-   "date": "2026-12-08",
+   "tag": "1.12.0",
+   "date": "2026-12-10",
    "repo": "obsidian-ai-assistant-suite"
   },
   {
    "name": "Git Note History",
-   "tag": "0.14.1",
-   "date": "2026-12-08",
+   "tag": "0.15.0",
+   "date": "2026-12-10",
    "repo": "obsidian-git-history-view"
+  },
+  {
+   "name": "AI Accounting",
+   "tag": "0.11.0",
+   "date": "2026-12-10",
+   "repo": "obsidian-ai-accounting"
   }
  ],
  "features": [
@@ -88,23 +88,23 @@
   ],
   [
    "ai-assistant-suite",
-   "1.11.0"
+   "1.12.0"
   ],
   [
    "git-note-history",
-   "0.14.1"
+   "0.15.0"
   ],
   [
    "ai-accounting",
-   "0.10.0"
+   "0.11.0"
   ],
   [
    "polyglot-helper",
-   "1.13.0"
+   "1.14.0"
   ],
   [
    "tasknotes-countdown",
-   "0.4.0"
+   "0.5.0"
   ],
   [
    "japan-work-secretary",
@@ -112,7 +112,7 @@
   ],
   [
    "pass-countdown",
-   "1.6.2"
+   "1.7.0"
   ],
   [
    "noesis",
