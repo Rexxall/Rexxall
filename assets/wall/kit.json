@@ -3,81 +3,81 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 41.78,
-   "d": 281
+   "pct": 42.89,
+   "d": 301
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
-   "pct": 30.78,
-   "d": 207
+   "pct": 30,
+   "d": 210
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.44,
-   "d": 184
+   "pct": 27.11,
+   "d": 190
   },
   {
    "id": "ai-accounting",
    "row": 1,
-   "pct": 37.11,
-   "d": 155
+   "pct": 36.78,
+   "d": 158
   },
   {
    "id": "polyglot-helper",
    "row": 1,
-   "pct": 34.89,
+   "pct": 34,
    "d": 146
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 28,
-   "d": 117
+   "pct": 29.22,
+   "d": 125
   },
   {
    "id": "japan-work-secretary",
    "row": 2,
-   "pct": 25.44,
-   "d": 96
+   "pct": 25,
+   "d": 100
   },
   {
    "id": "pass-countdown",
    "row": 2,
-   "pct": 24.89,
-   "d": 92
+   "pct": 25,
+   "d": 98
   },
   {
    "id": "noesis",
    "row": 2,
-   "pct": 24.89,
+   "pct": 25,
    "d": 0
   },
   {
    "id": "bunmyaku",
    "row": 2,
-   "pct": 24.78,
+   "pct": 25,
    "d": 0
   }
  ],
  "releases": [
   {
    "name": "AI Assistant Suite",
-   "tag": "1.12.0",
-   "date": "2026-12-10",
+   "tag": "1.12.1",
+   "date": "2026-12-11",
    "repo": "obsidian-ai-assistant-suite"
   },
   {
    "name": "Git Note History",
-   "tag": "0.15.0",
-   "date": "2026-12-10",
+   "tag": "0.15.1",
+   "date": "2026-12-11",
    "repo": "obsidian-git-history-view"
   },
   {
    "name": "AI Accounting",
-   "tag": "0.11.0",
-   "date": "2026-12-10",
+   "tag": "0.11.1",
+   "date": "2026-12-11",
    "repo": "obsidian-ai-accounting"
   }
  ],
@@ -88,31 +88,31 @@
   ],
   [
    "ai-assistant-suite",
-   "1.12.0"
+   "1.12.1"
   ],
   [
    "git-note-history",
-   "0.15.0"
+   "0.15.1"
   ],
   [
    "ai-accounting",
-   "0.11.0"
+   "0.11.1"
   ],
   [
    "polyglot-helper",
-   "1.14.0"
+   "1.14.1"
   ],
   [
    "tasknotes-countdown",
-   "0.5.0"
+   "0.5.1"
   ],
   [
    "japan-work-secretary",
-   "1.9.2"
+   "1.10.0"
   ],
   [
    "pass-countdown",
-   "1.7.0"
+   "1.7.1"
   ],
   [
    "noesis",
