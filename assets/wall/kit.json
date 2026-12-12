@@ -3,61 +3,61 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 42.89,
-   "d": 301
+   "pct": 42,
+   "d": 308
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
-   "pct": 30,
-   "d": 210
+   "pct": 30.33,
+   "d": 222
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.11,
-   "d": 190
+   "pct": 27.67,
+   "d": 203
   },
   {
    "id": "ai-accounting",
    "row": 1,
-   "pct": 36.78,
-   "d": 158
+   "pct": 36.11,
+   "d": 166
   },
   {
    "id": "polyglot-helper",
    "row": 1,
-   "pct": 34,
-   "d": 146
+   "pct": 33.56,
+   "d": 154
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 29.22,
-   "d": 125
-  },
-  {
-   "id": "japan-work-secretary",
-   "row": 2,
-   "pct": 25,
-   "d": 100
+   "pct": 30.33,
+   "d": 139
   },
   {
    "id": "pass-countdown",
    "row": 2,
-   "pct": 25,
-   "d": 98
+   "pct": 25.44,
+   "d": 105
+  },
+  {
+   "id": "japan-work-secretary",
+   "row": 2,
+   "pct": 24.89,
+   "d": 101
   },
   {
    "id": "noesis",
    "row": 2,
-   "pct": 25,
+   "pct": 24.89,
    "d": 0
   },
   {
    "id": "bunmyaku",
    "row": 2,
-   "pct": 25,
+   "pct": 24.78,
    "d": 0
   }
  ],
@@ -107,12 +107,12 @@
    "0.5.1"
   ],
   [
-   "japan-work-secretary",
-   "1.10.0"
-  ],
-  [
    "pass-countdown",
    "1.7.1"
+  ],
+  [
+   "japan-work-secretary",
+   "1.10.0"
   ],
   [
    "noesis",
