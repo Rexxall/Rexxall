@@ -11,6 +11,7 @@ I trained in medicine and speak Chinese, English and Japanese. What each poster 
 
 **Obsidian plugins**, newest feature first
 
+- **[Video Summary](https://github.com/Rexxall/obsidian-video-summary)**: A video link in, a finished note out. New in [2.18.0](https://github.com/Rexxall/obsidian-video-summary/releases/tag/2.18.0), 16 Dec 2026: Bring a question to a video.
 - **[AI Assistant Suite](https://github.com/Rexxall/obsidian-ai-assistant-suite)**: AI suggests title, tags and folder. You tick what to apply. New in [1.12.1](https://github.com/Rexxall/obsidian-ai-assistant-suite/releases/tag/1.12.1), 11 Dec 2026: Antigravity (agy) answers come back whole, and leftovers are shown.
 - **[Git Note History](https://github.com/Rexxall/obsidian-git-history-view)**: Find a sentence you deleted. Take back only that part. New in [0.15.1](https://github.com/Rexxall/obsidian-git-history-view/releases/tag/0.15.1), 11 Dec 2026: Deletions read as deletions.
 - **[AI Accounting](https://github.com/Rexxall/obsidian-ai-accounting)**: A receipt in, a checked ledger entry out. New in [0.11.1](https://github.com/Rexxall/obsidian-ai-accounting/releases/tag/0.11.1), 11 Dec 2026: A statement whose amounts carry a sign is read by the sign, as in 0.10.1.
@@ -18,7 +19,6 @@ I trained in medicine and speak Chinese, English and Japanese. What each poster 
 - **[Polyglot Helper](https://github.com/Rexxall/obsidian-polyglot-helper)**: Look up a word where you read. It comes back for review. New in [1.14.1](https://github.com/Rexxall/obsidian-polyglot-helper/releases/tag/1.14.1), 11 Dec 2026: Clearing the cache never deletes your files.
 - **[Pass Countdown](https://github.com/Rexxall/obsidian-pass-countdown)**: For passes: uses left, days left, and the pace to use them up. New in [1.7.1](https://github.com/Rexxall/obsidian-pass-countdown/releases/tag/1.7.1), 11 Dec 2026: The sample stays a sample.
 - **[Japan Work Secretary](https://github.com/Rexxall/japan-work-secretary)**: Part-time shifts in Japan, warned before 28 hours a week. New in [1.10.0](https://github.com/Rexxall/japan-work-secretary/releases/tag/1.10.0), 11 Dec 2026: The hours sheet counts hours on the day they were worked.
-- **[Video Summary](https://github.com/Rexxall/obsidian-video-summary)**: A video link in, a finished note out. New in [2.17.0](https://github.com/Rexxall/obsidian-video-summary/releases/tag/2.17.0), 8 Dec 2026: Writing styles and the quote format keep up with new versions.
 
 **Theme**
 

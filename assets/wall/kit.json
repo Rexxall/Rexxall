@@ -63,6 +63,12 @@
  ],
  "releases": [
   {
+   "name": "Video Summary",
+   "tag": "2.18.0",
+   "date": "2026-12-16",
+   "repo": "obsidian-video-summary"
+  },
+  {
    "name": "AI Assistant Suite",
    "tag": "1.12.1",
    "date": "2026-12-11",
@@ -73,18 +79,12 @@
    "tag": "0.15.1",
    "date": "2026-12-11",
    "repo": "obsidian-git-history-view"
-  },
-  {
-   "name": "AI Accounting",
-   "tag": "0.11.1",
-   "date": "2026-12-11",
-   "repo": "obsidian-ai-accounting"
   }
  ],
  "features": [
   [
    "video-summary",
-   "2.17.0"
+   "2.18.0"
   ],
   [
    "ai-assistant-suite",
