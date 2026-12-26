@@ -3,44 +3,44 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 43.33,
+   "pct": 43,
    "d": 389
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
-   "pct": 29.22,
-   "d": 262
+   "pct": 29.44,
+   "d": 266
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.44,
-   "d": 246
+   "pct": 27.56,
+   "d": 250
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 34.78,
-   "d": 199
+   "pct": 34.89,
+   "d": 203
   },
   {
    "id": "ai-accounting",
    "row": 1,
-   "pct": 34.22,
-   "d": 196
+   "pct": 34.11,
+   "d": 198
   },
   {
    "id": "polyglot-helper",
    "row": 1,
    "pct": 31,
-   "d": 178
+   "d": 180
   },
   {
    "id": "japan-work-secretary",
    "row": 2,
    "pct": 25,
-   "d": 121
+   "d": 122
   },
   {
    "id": "pass-countdown",
@@ -64,20 +64,20 @@
  "releases": [
   {
    "name": "Video Summary",
-   "tag": "2.18.0",
-   "date": "2026-12-16",
+   "tag": "2.18.1",
+   "date": "2026-12-26",
    "repo": "obsidian-video-summary"
   },
   {
    "name": "AI Assistant Suite",
-   "tag": "1.12.1",
-   "date": "2026-12-11",
+   "tag": "1.12.3",
+   "date": "2026-12-26",
    "repo": "obsidian-ai-assistant-suite"
   },
   {
    "name": "Git Note History",
-   "tag": "0.15.1",
-   "date": "2026-12-11",
+   "tag": "0.15.3",
+   "date": "2026-12-26",
    "repo": "obsidian-git-history-view"
   }
  ],
@@ -88,31 +88,31 @@
   ],
   [
    "ai-assistant-suite",
-   "1.12.1"
+   "1.12.3"
   ],
   [
    "git-note-history",
-   "0.15.1"
+   "0.15.2"
   ],
   [
    "tasknotes-countdown",
-   "0.5.1"
+   "0.6.0"
   ],
   [
    "ai-accounting",
-   "0.11.1"
+   "0.11.2"
   ],
   [
    "polyglot-helper",
-   "1.14.1"
+   "1.15.0"
   ],
   [
    "japan-work-secretary",
-   "1.10.0"
+   "1.10.1"
   ],
   [
    "pass-countdown",
-   "1.7.1"
+   "1.7.2"
   ],
   [
    "noesis",
