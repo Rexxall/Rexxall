@@ -12,6 +12,7 @@ const SITE = "https://rexxall.github.io/";
 // the two web apps open in the browser; everything else installs in Obsidian
 const APP = { noesis: SITE + "noesis-paper-companion/", bunmyaku: SITE + "bunmyaku-nihongo/" };
 const THEME = { name: "Ithaca", repo: "obsidian-ithaca", line: "Your vault, kept like a paper notebook." };
+const EXT = { name: "Encore", repo: "encore-lyrics", line: "Bilingual lyrics that keep up with the live version, on YouTube and Bilibili." };
 
 const fmtDate = iso => new Date(iso + (iso.length === 10 ? "T00:00:00Z" : "")).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const esc = s => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -29,6 +30,7 @@ function listSection(list, releases) {
       const f = i.feature ? ` New in [${i.feature.tag}](${rel(i.repo, i.feature.tag)}), ${fmtDate(i.feature.date)}: ${i.feature.headline}.` : "";
       out.push(`- **[${i.name}](https://github.com/Rexxall/${i.repo})**: ${i.line}${f}`);
     });
+  out.push("", "**Browser extension**", "", `- **[${EXT.name}](https://github.com/Rexxall/${EXT.repo})**: ${EXT.line}`);
   out.push("", "**Theme**", "", `- **[${THEME.name}](https://github.com/Rexxall/${THEME.repo})**: ${THEME.line} Install it from the [latest release](https://github.com/Rexxall/${THEME.repo}/releases/latest).`);
   return out;
 }
