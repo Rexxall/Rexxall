@@ -3,50 +3,50 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 43,
-   "d": 389
+   "pct": 42.33,
+   "d": 394
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
-   "pct": 29.44,
-   "d": 266
+   "pct": 29.78,
+   "d": 277
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.56,
-   "d": 250
+   "pct": 27.89,
+   "d": 259
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 34.89,
-   "d": 203
+   "pct": 35.78,
+   "d": 220
   },
   {
    "id": "ai-accounting",
    "row": 1,
-   "pct": 34.11,
-   "d": 198
+   "pct": 33.67,
+   "d": 207
   },
   {
    "id": "polyglot-helper",
    "row": 1,
-   "pct": 31,
-   "d": 180
+   "pct": 30.56,
+   "d": 187
+  },
+  {
+   "id": "pass-countdown",
+   "row": 2,
+   "pct": 25.11,
+   "d": 132
   },
   {
    "id": "japan-work-secretary",
    "row": 2,
    "pct": 25,
-   "d": 122
-  },
-  {
-   "id": "pass-countdown",
-   "row": 2,
-   "pct": 25,
-   "d": 125
+   "d": 130
   },
   {
    "id": "noesis",
@@ -57,7 +57,7 @@
   {
    "id": "bunmyaku",
    "row": 2,
-   "pct": 25,
+   "pct": 24.89,
    "d": 0
   }
  ],
@@ -107,12 +107,12 @@
    "1.15.0"
   ],
   [
-   "japan-work-secretary",
-   "1.10.1"
-  ],
-  [
    "pass-countdown",
    "1.7.2"
+  ],
+  [
+   "japan-work-secretary",
+   "1.10.1"
   ],
   [
    "noesis",
