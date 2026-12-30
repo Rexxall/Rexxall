@@ -3,55 +3,55 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 41.22,
-   "d": 409
+   "pct": 41.67,
+   "d": 420
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
-   "pct": 31,
-   "d": 307
+   "pct": 30.78,
+   "d": 310
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.78,
-   "d": 276
+   "pct": 27.56,
+   "d": 279
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 36.44,
-   "d": 250
+   "pct": 36.67,
+   "d": 257
   },
   {
    "id": "ai-accounting",
    "row": 1,
-   "pct": 32.44,
-   "d": 222
+   "pct": 32.11,
+   "d": 225
   },
   {
    "id": "polyglot-helper",
    "row": 1,
-   "pct": 31.11,
-   "d": 213
+   "pct": 31.22,
+   "d": 218
   },
   {
    "id": "pass-countdown",
    "row": 2,
-   "pct": 25.67,
-   "d": 143
+   "pct": 25.56,
+   "d": 145
   },
   {
    "id": "japan-work-secretary",
    "row": 2,
-   "pct": 25.33,
-   "d": 141
+   "pct": 25.22,
+   "d": 143
   },
   {
    "id": "noesis",
    "row": 2,
-   "pct": 24.44,
+   "pct": 24.67,
    "d": 0
   },
   {
@@ -63,22 +63,22 @@
  ],
  "releases": [
   {
-   "name": "Video Summary",
-   "tag": "2.19.1",
-   "date": "2026-12-28",
-   "repo": "obsidian-video-summary"
-  },
-  {
    "name": "AI Assistant Suite",
-   "tag": "1.12.3",
-   "date": "2026-12-26",
+   "tag": "1.12.4",
+   "date": "2026-12-30",
    "repo": "obsidian-ai-assistant-suite"
   },
   {
    "name": "Git Note History",
-   "tag": "0.15.3",
-   "date": "2026-12-26",
+   "tag": "0.15.4",
+   "date": "2026-12-30",
    "repo": "obsidian-git-history-view"
+  },
+  {
+   "name": "AI Accounting",
+   "tag": "0.13.0",
+   "date": "2026-12-30",
+   "repo": "obsidian-ai-accounting"
   }
  ],
  "features": [
@@ -88,7 +88,7 @@
   ],
   [
    "ai-assistant-suite",
-   "1.12.3"
+   "1.12.4"
   ],
   [
    "git-note-history",
@@ -112,7 +112,7 @@
   ],
   [
    "japan-work-secretary",
-   "1.10.1"
+   "1.12.0"
   ],
   [
    "noesis",
