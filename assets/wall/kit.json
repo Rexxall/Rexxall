@@ -3,61 +3,61 @@
   {
    "id": "video-summary",
    "row": 0,
-   "pct": 41.56,
-   "d": 426
+   "pct": 41.44,
+   "d": 435
   },
   {
    "id": "ai-assistant-suite",
    "row": 0,
    "pct": 30.67,
-   "d": 314
+   "d": 322
   },
   {
    "id": "git-note-history",
    "row": 0,
-   "pct": 27.78,
-   "d": 284
+   "pct": 27.89,
+   "d": 293
   },
   {
    "id": "tasknotes-countdown",
    "row": 1,
-   "pct": 37.44,
-   "d": 270
+   "pct": 37.78,
+   "d": 284
   },
   {
    "id": "ai-accounting",
    "row": 1,
    "pct": 31.78,
-   "d": 229
+   "d": 239
   },
   {
    "id": "polyglot-helper",
    "row": 1,
-   "pct": 30.78,
-   "d": 222
+   "pct": 30.44,
+   "d": 229
   },
   {
    "id": "pass-countdown",
    "row": 2,
-   "pct": 25.67,
-   "d": 149
+   "pct": 26,
+   "d": 156
   },
   {
    "id": "japan-work-secretary",
    "row": 2,
-   "pct": 25.33,
-   "d": 147
+   "pct": 25.67,
+   "d": 154
   },
   {
    "id": "noesis",
    "row": 2,
-   "pct": 24.44,
+   "pct": 24.22,
    "d": 0
   },
   {
    "id": "bunmyaku",
    "row": 2,
-   "pct": 24.56,
+   "pct": 24.11,
    "d": 0
   }
  ],
